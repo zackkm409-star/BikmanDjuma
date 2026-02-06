@@ -48,7 +48,7 @@
 
 - 🌱 I’m currently learning **React native**
 
-- 👨‍💻 All of my projects are available at [https://bikmandjumaportfolio.netlify.app/](https://bikmandjumaportfolio.netlify.app/)
+- 👨‍💻 All of my projects are available at [https://savvy-coder.netlify.app/](https://savvy-coder.netlify.app/)
 
 - 📫 How to reach me **ntiruhungwab@gmail.com**
 
